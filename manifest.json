@@ -1,0 +1,473 @@
+{
+    "release": "2026-12",
+    "generated_at": "2026-12-17T11:58:47+00:00",
+    "sample_limit": null,
+    "formats": [
+        "csv",
+        "jsonl",
+        "xlsx",
+        "sqlite"
+    ],
+    "rows": {
+        "manuscripts": 382825,
+        "works": 94754,
+        "people": 66794,
+        "libraries": 540,
+        "subjects": 129,
+        "languages": 21,
+        "scripts": 20,
+        "collections": 37150,
+        "collection_readings": 31850,
+        "manuscript_scribes": 98309,
+        "manuscript_people": 108623,
+        "manuscript_scripts": 318258,
+        "work_authors": 44610,
+        "work_people": 54185,
+        "work_languages": 96010,
+        "work_subjects": 73420,
+        "work_relations": 11125,
+        "manuscript_relations": 7542,
+        "person_periods": 4912,
+        "redirects": 9790,
+        "sources": 294,
+        "source_volumes": 1492,
+        "volume_parts": 217,
+        "catalogers": 107,
+        "cataloger_volumes": 598,
+        "cataloger_volume_parts": 226,
+        "cataloger_sources": 8,
+        "source_items": 348214,
+        "source_entries": 838851,
+        "manuscript_notes": 575719,
+        "text_excerpts": 249707,
+        "date_estimates": 251887,
+        "claims": 865,
+        "work_text_relations": 20668
+    },
+    "files": {
+        "CITATION.cff": {
+            "bytes": 567,
+            "sha256": "1034173ff47dd5672288ca84a48206de2a3e7edcedec6daa7e55485ba97a7bcb"
+        },
+        "README.md": {
+            "bytes": 7486,
+            "sha256": "103adc2b01e9b9db31af0ee110f053de247b5733d7f08e5bd9005d9eceeb4bf8"
+        },
+        "csv/cataloger_sources.csv": {
+            "bytes": 169,
+            "sha256": "21af8aba0dcedbd0f1686fc2a54c395745f9dc985092c5df57ee05de5b19cecb"
+        },
+        "csv/cataloger_volume_parts.csv": {
+            "bytes": 3769,
+            "sha256": "bcf70c924b2ccac48da3757e79d89e12568847b1ef2a731e36c23066e90912dc"
+        },
+        "csv/cataloger_volumes.csv": {
+            "bytes": 10184,
+            "sha256": "8e9b8c3b9d3770c00d59aa705372f17957f06655c949b9c199f77a4c8d086ec1"
+        },
+        "csv/catalogers.csv": {
+            "bytes": 102944,
+            "sha256": "0dbe5f3fda86d90ec826100ec03052c01cfe3bbc5379f8c09275482af5a1dc24"
+        },
+        "csv/claims.csv": {
+            "bytes": 55217,
+            "sha256": "c1c23a25d189cbac5555cbea6b403f799e47c216e37bdb816f95a0d7c0c73a15"
+        },
+        "csv/collection_readings.csv": {
+            "bytes": 789763,
+            "sha256": "0e9e8e5c7def1a5ffd424c9caff8136e73c557d0baac7d1f7bc657c3d462e509"
+        },
+        "csv/collections.csv": {
+            "bytes": 6162166,
+            "sha256": "a4d8f7f06237cb87f1a1466e314e7835d31d42a208bac813d15684b1c64e4f0e"
+        },
+        "csv/date_estimates.csv": {
+            "bytes": 21436096,
+            "sha256": "bda24f1a9229486b89fba2195bf46ceb689096d2dc83fd674be5f40f3f199430"
+        },
+        "csv/languages.csv": {
+            "bytes": 342,
+            "sha256": "d8fd0b366bd6661eb202cb066b9a2a0598622d11fb86c6bc32b8451f8dbf6026"
+        },
+        "csv/libraries.csv": {
+            "bytes": 85873,
+            "sha256": "049fe3c68136e20299e1b8b6b30fb0b46c816a92df83b550cc322f5c8251fd19"
+        },
+        "csv/manuscript_notes.csv": {
+            "bytes": 87895019,
+            "sha256": "5ffc9b5d9ac8054a7a03f140f0a988830b5efa1de2b4206a852d4cc5f0322d4e"
+        },
+        "csv/manuscript_people.csv": {
+            "bytes": 2897029,
+            "sha256": "83d335e9520de592748b4b8806327fda861b7a37218f3fea75529ebbe12c6947"
+        },
+        "csv/manuscript_relations.csv": {
+            "bytes": 436879,
+            "sha256": "06e241abdc27553c7baf74d7f2d7c9f7f0954c9051d11c0c5159d6836005ded1"
+        },
+        "csv/manuscript_scribes.csv": {
+            "bytes": 1617517,
+            "sha256": "6d160cd40b891e771e9df72ed561db6f54c3005305a12175b2f3f1e4cb58bd03"
+        },
+        "csv/manuscript_scripts.csv": {
+            "bytes": 4395179,
+            "sha256": "9a2802d2b8b1d859ed3f4c0a23f77beb7d491c3780c95041997bd7eb0998aed9"
+        },
+        "csv/manuscripts.csv": {
+            "bytes": 193302362,
+            "sha256": "d709a37891676dedc1d535434c7f072a797a8c5cd45ac8868e38245a290ae249"
+        },
+        "csv/people.csv": {
+            "bytes": 16941228,
+            "sha256": "c757e6f3cb87e16563d5156ee85aa919e8f98c8a9f7a714e3e9d254457576dbf"
+        },
+        "csv/person_periods.csv": {
+            "bytes": 865803,
+            "sha256": "68b8f37fab2dd5c0079e7880bd251b8700fe0aba97e8f5e11dbdec7c91ffcc42"
+        },
+        "csv/redirects.csv": {
+            "bytes": 189802,
+            "sha256": "9875a8200b755f901dbd8551d8eabedf177e9a938446fe1d46d72552d12845a1"
+        },
+        "csv/scripts.csv": {
+            "bytes": 363,
+            "sha256": "f6014f43c7826b502de1dfa1b5898f4a14d7bf6bbc4668a663c899859b33fa0f"
+        },
+        "csv/source_entries.csv": {
+            "bytes": 97474913,
+            "sha256": "64fdace385305581ba3cb1e248e2ed0d8f8f91946a9e08749418d974f7b434e3"
+        },
+        "csv/source_items.csv": {
+            "bytes": 34346651,
+            "sha256": "655c7939a32b63bbbe1e37d5b3f7a1cb4ec3dbc62a97a17adfb35f197b33bf5d"
+        },
+        "csv/source_volumes.csv": {
+            "bytes": 156313,
+            "sha256": "a183fb919fc74b486b82f355267130eebc6afd88e1f90d5c24e65045bfdc80af"
+        },
+        "csv/sources.csv": {
+            "bytes": 72033,
+            "sha256": "9c83d05887e5b20cc0df64a7178531790bdc706141071d98ab8df749b029578a"
+        },
+        "csv/subjects.csv": {
+            "bytes": 6272,
+            "sha256": "05c3dad85776eba85dc8ab788ec77c412976664c9e8e5332ab34905022664569"
+        },
+        "csv/text_excerpts.csv": {
+            "bytes": 53223862,
+            "sha256": "6952f3dd19036e2a2a41c08ebfa5f5f83f83827828c703fe4cbbb663fc5359d6"
+        },
+        "csv/volume_parts.csv": {
+            "bytes": 15325,
+            "sha256": "c291cad24efd4515c3bc480ed183c6006ee37bfae955c65c87c2711adaf3d958"
+        },
+        "csv/work_authors.csv": {
+            "bytes": 677530,
+            "sha256": "aa6870354fe4b1de040044eddf4fbe87ced65ca941e3d38679772c0e0744731f"
+        },
+        "csv/work_languages.csv": {
+            "bytes": 757445,
+            "sha256": "c1c2accc0d9e253a4ca2f8079cfff955e0facdca2df180ed2b3a10d258b82985"
+        },
+        "csv/work_people.csv": {
+            "bytes": 1647018,
+            "sha256": "9a00423e4cf6652ce13adcd7588be55414a9cbcca4a7aca33fd305562d39e537"
+        },
+        "csv/work_relations.csv": {
+            "bytes": 387406,
+            "sha256": "61510c99ac988be2cb8a7c5b9456937319502b0d141d7e115879430dd2bb9d96"
+        },
+        "csv/work_subjects.csv": {
+            "bytes": 628879,
+            "sha256": "0b1da9ab287b9267b757cb7c1712be22bf524eee07f98fdf3a700a82e218eb0e"
+        },
+        "csv/work_text_relations.csv": {
+            "bytes": 5590645,
+            "sha256": "a7cd3ecadbffe0b64aaa210f3d9b9d10877346efb673d37f6acec3c9e22a7207"
+        },
+        "csv/works.csv": {
+            "bytes": 60120125,
+            "sha256": "548360c48e0b0fcc47127be7ddcc24346aac6060a9ee3236ef84d421b109a14f"
+        },
+        "datapackage.json": {
+            "bytes": 91658,
+            "sha256": "53099665ccc22414a0a0efbc536b3e65942eacdac58b16e5724c5f4af3bb4549"
+        },
+        "fahares.sqlite": {
+            "bytes": 677339136,
+            "sha256": "654ee7523da8149df356920fbf9b31107a51c958aec1c65e10d51232326f47b5"
+        },
+        "jsonl/cataloger_sources.jsonl": {
+            "bytes": 442,
+            "sha256": "b89778ab1355841f49b510af265ae7c8545f739f042bac3d74f6d967cd1f56cb"
+        },
+        "jsonl/cataloger_volume_parts.jsonl": {
+            "bytes": 13451,
+            "sha256": "d51e7586afb40c704828899f220b40a269fefc699509f402525ac6cc9ddba540"
+        },
+        "jsonl/cataloger_volumes.jsonl": {
+            "bytes": 37056,
+            "sha256": "ae58114ded3c85d9f77b955bce64bf254fecf6685e075d04956b3aeebc6ab34f"
+        },
+        "jsonl/catalogers.jsonl": {
+            "bytes": 118599,
+            "sha256": "cb7b5721365345ba0f39d86d7bfdf6087357a34cabee9f8e621ef520ac23251c"
+        },
+        "jsonl/claims.jsonl": {
+            "bytes": 172504,
+            "sha256": "a3ca3d3e5523ea7dfd457421ddbd0d41c8155874eda316a55d893449ef1e6b8b"
+        },
+        "jsonl/collection_readings.jsonl": {
+            "bytes": 2414073,
+            "sha256": "41c37dad2a7bc12358379a2c96462f8f26b8818f62f73d79a6daafd6e66a88f1"
+        },
+        "jsonl/collections.jsonl": {
+            "bytes": 14630469,
+            "sha256": "b9288876d1147a1a7ffbdf5ded463d81f84e3c41fe7bb9e2fe2490cf0efa139c"
+        },
+        "jsonl/date_estimates.jsonl": {
+            "bytes": 84430227,
+            "sha256": "d1eaf832f8d57750ecd5c929ce6210b2c241e8ec39fbdfd59c80f237bd7aa473"
+        },
+        "jsonl/languages.jsonl": {
+            "bytes": 879,
+            "sha256": "5f1dd77f2709a34e27d8b03d61059b2108df68f610cd3d711eff0cb71ea5bb40"
+        },
+        "jsonl/libraries.jsonl": {
+            "bytes": 138607,
+            "sha256": "80027754618235911e74f8f2b6efd384dd4a300d4bbc2bd1d62a04813419d535"
+        },
+        "jsonl/manuscript_notes.jsonl": {
+            "bytes": 169142946,
+            "sha256": "0ed0d4a61dde49ff2aaa440763241c2bb276f66132859b45681a329ded57fa79"
+        },
+        "jsonl/manuscript_people.jsonl": {
+            "bytes": 12440820,
+            "sha256": "9e005742c1d105900ac916f153a8c2bb16523db566e139207aa622309d0fab2b"
+        },
+        "jsonl/manuscript_relations.jsonl": {
+            "bytes": 1015824,
+            "sha256": "c2cfb326efadffb64e2406ccddae0d1424c55b23c06b85a70880ef02d5d72987"
+        },
+        "jsonl/manuscript_scribes.jsonl": {
+            "bytes": 7810410,
+            "sha256": "00088d9ac3db9247d950bf7ebc79f385787d23bcb681167b78a6fb2b18948eb8"
+        },
+        "jsonl/manuscript_scripts.jsonl": {
+            "bytes": 18080235,
+            "sha256": "a226b3d9ada1b93aec568b1219a6960f1b328f2311f2b359d59f2bce924162f5"
+        },
+        "jsonl/manuscripts.jsonl": {
+            "bytes": 624558934,
+            "sha256": "7ed3ba5215eb58526299d8ec5ee3d99fe9f4e988f4992af18db42cafd031ab6e"
+        },
+        "jsonl/people.jsonl": {
+            "bytes": 50719150,
+            "sha256": "d33cda94ddc720b95dee3de2b55bda4bfb2096cdd3c55297a165535e94df56d6"
+        },
+        "jsonl/person_periods.jsonl": {
+            "bytes": 2021124,
+            "sha256": "b5e3b7f840f8f06d1f6156898b51bc4b5fb41291a6d8474bd51f3c19442da9cb"
+        },
+        "jsonl/redirects.jsonl": {
+            "bytes": 571580,
+            "sha256": "f55c418a0897989402e8ef56ad9bb98f67dae59e84c770c07cbe50c4dd2cf8a0"
+        },
+        "jsonl/scripts.jsonl": {
+            "bytes": 1014,
+            "sha256": "ff8801a030ddc75242018e5bcdf5e4cc95fb19b3e4847447dff565b29f868409"
+        },
+        "jsonl/source_entries.jsonl": {
+            "bytes": 404649200,
+            "sha256": "1ac6ff9d7ed41799d6791387caa204d1cb45d5a5a6495b85e9110a4c40450129"
+        },
+        "jsonl/source_items.jsonl": {
+            "bytes": 102120590,
+            "sha256": "e1541b83641667e7f344819a79e66369af5e7167168b2dc02bc22d3db4220463"
+        },
+        "jsonl/source_volumes.jsonl": {
+            "bytes": 504402,
+            "sha256": "3d79ac4d67ed34ef457eb8d9828b4ae0224f05c5c3ac479fd8e2305b70a14d8c"
+        },
+        "jsonl/sources.jsonl": {
+            "bytes": 150024,
+            "sha256": "8f2f02198d59b8730befa7103b756f4b5a20b84b5bc5802b37ad056533270803"
+        },
+        "jsonl/subjects.jsonl": {
+            "bytes": 13207,
+            "sha256": "a37e81a019bded6578f99136e8ea8824a827be20e93928c39d3c2950fb9e7b0f"
+        },
+        "jsonl/text_excerpts.jsonl": {
+            "bytes": 82425074,
+            "sha256": "532de0461092960eee63f693dbd12ae4d3f54f7c8f306735a1bb851e35a18be4"
+        },
+        "jsonl/volume_parts.jsonl": {
+            "bytes": 32446,
+            "sha256": "d3f2a0fc3df4714406915a833be5026d0d6b69cc997e3c481d3cf30a7d0338b6"
+        },
+        "jsonl/work_authors.jsonl": {
+            "bytes": 3220178,
+            "sha256": "0af98f5f8a2834167e80a169840a2eda27483d0b17f2f13696eb6fcc4d964e54"
+        },
+        "jsonl/work_languages.jsonl": {
+            "bytes": 3253682,
+            "sha256": "77d2d487ac48463691fd87b50b1defd389e7d1f75dbb4683d9a6a804b4c046a1"
+        },
+        "jsonl/work_people.jsonl": {
+            "bytes": 8985139,
+            "sha256": "451d8b6d1153b372407266f89077251e27219a9d289960de11890b94d5186ede"
+        },
+        "jsonl/work_relations.jsonl": {
+            "bytes": 1266247,
+            "sha256": "2c6ce042b1b11ebf57b8905148c39b363f48aae7e90922f03c7cb0e033f00e9e"
+        },
+        "jsonl/work_subjects.jsonl": {
+            "bytes": 2464357,
+            "sha256": "386b286938b9fcaaf0644747fc8b856fa5fe02e9a25406cee2c8e019c2a74620"
+        },
+        "jsonl/work_text_relations.jsonl": {
+            "bytes": 9240910,
+            "sha256": "7b1c6a6ad2df7d35049b89ea6ac216f0b70317a93e3751e0a5c4213aee5d8353"
+        },
+        "jsonl/works.jsonl": {
+            "bytes": 120473922,
+            "sha256": "1804227ca909b15b9f7a8efc7ed0aa57ac2bb0ab63ca0749bcfddf7c7a263834"
+        },
+        "xlsx/cataloger_sources.xlsx": {
+            "bytes": 4778,
+            "sha256": "c7b06afb6fd971c43403ebf847dd5b2e692cbb7d5f62446e991a2bdd48d64979"
+        },
+        "xlsx/cataloger_volume_parts.xlsx": {
+            "bytes": 8123,
+            "sha256": "e22867078d7460653be851784276b9aa240ca4a493bee244873d53fc035902a4"
+        },
+        "xlsx/cataloger_volumes.xlsx": {
+            "bytes": 13623,
+            "sha256": "0dd2ff5489d8d86ced820900025204879f2673a480ac8b8f0cc3dc714b26773f"
+        },
+        "xlsx/catalogers.xlsx": {
+            "bytes": 33759,
+            "sha256": "5cc5e58bda173c43b4e510ffe53a81272ad36ba4f9090f39fc2ed07091189269"
+        },
+        "xlsx/claims.xlsx": {
+            "bytes": 39111,
+            "sha256": "b2d374853613f0745b13b76879e11f220fcfab0ee9541fe142789495fa491737"
+        },
+        "xlsx/collection_readings.xlsx": {
+            "bytes": 630247,
+            "sha256": "db333d4863b181432d5e776dd9d144aa4d7ed89cbeb645ac016df8925f130344"
+        },
+        "xlsx/collections.xlsx": {
+            "bytes": 1904324,
+            "sha256": "7315f915385e57584b311b2be784e3c71d45846e9d845a1c4ff82423b070a360"
+        },
+        "xlsx/date_estimates.xlsx": {
+            "bytes": 14174759,
+            "sha256": "0c0da18075de1e7f8d7ce1fa2b87e9444b4d4b09bb47b2e65c0039fba6da5128"
+        },
+        "xlsx/languages.xlsx": {
+            "bytes": 5118,
+            "sha256": "67b93007af5abc6de297326950b9ef5728c723adff3fbabe49b8426412143f3b"
+        },
+        "xlsx/libraries.xlsx": {
+            "bytes": 32737,
+            "sha256": "0a0896707880fdea15f659cd034e25f4c19fd3b8473aeff2db117bcb95b43d18"
+        },
+        "xlsx/manuscript_notes.xlsx": {
+            "bytes": 36440164,
+            "sha256": "03d5eacaf6e42898c5da3811f22b2d4faf47ddb97f84883f71a6cdb19f25e738"
+        },
+        "xlsx/manuscript_people.xlsx": {
+            "bytes": 2342715,
+            "sha256": "309681d90f2db33cbffc52997c6fddeb209822c4c625ef99d308f95e6ad5778f"
+        },
+        "xlsx/manuscript_relations.xlsx": {
+            "bytes": 205321,
+            "sha256": "2c5bfbb3d0376c182c43c88dd6b1485c9fea09f3f5d23f4bc62229ce12ebd85e"
+        },
+        "xlsx/manuscript_scribes.xlsx": {
+            "bytes": 1654953,
+            "sha256": "de17414bd5aa146563b22046692f7ec2f60f1f8a3acb5c68701bd0328c15ec03"
+        },
+        "xlsx/manuscript_scripts.xlsx": {
+            "bytes": 4681497,
+            "sha256": "6c1a1754bd70fee23f80b47ca52a2d7ff9d7fe3739c30fd97eeda2293583f364"
+        },
+        "xlsx/manuscripts.xlsx": {
+            "bytes": 94027740,
+            "sha256": "ba2538e17e0bb6a2284e9a2bb3d29ee0063ab717f2af31c3b751e2d080f61516"
+        },
+        "xlsx/people.xlsx": {
+            "bytes": 6406231,
+            "sha256": "f2bd422c44a88a3f401cb6fa4eba8e8f38b1a19b91f097ec42dea935b966116a"
+        },
+        "xlsx/person_periods.xlsx": {
+            "bytes": 388697,
+            "sha256": "50ec3c7f7746a0b5b2a4de7479a7f5573ca4aee24ab83e0970b04bb48d0a6866"
+        },
+        "xlsx/redirects.xlsx": {
+            "bytes": 181135,
+            "sha256": "aabaf2d5bd19a776f11bda1859329637a1826b25fb84ea0c56dbf07c7f0c9547"
+        },
+        "xlsx/scripts.xlsx": {
+            "bytes": 5058,
+            "sha256": "43f826d813c9c30ec3984991ad4823d017ee219157d4d5eeaf35bfd2585d8362"
+        },
+        "xlsx/source_entries.xlsx": {
+            "bytes": 50850521,
+            "sha256": "e6643554bd0af9f9431299357a14311381f6da91c10f55a442c2b7fdfb8465bc"
+        },
+        "xlsx/source_items.xlsx": {
+            "bytes": 19847309,
+            "sha256": "e7ac4e915b0fe39514dc19622678f036c8487d6adf61db7acb41867d6d7ce592"
+        },
+        "xlsx/source_volumes.xlsx": {
+            "bytes": 58043,
+            "sha256": "2e0ddf91e75f173b07bd4eadb22ea6be35d0e69172821307e014659354fc66d5"
+        },
+        "xlsx/sources.xlsx": {
+            "bytes": 32598,
+            "sha256": "d36628a53072974bc8c79e503e657ada12e48d6a4bdf06911d1fc6754981ad73"
+        },
+        "xlsx/subjects.xlsx": {
+            "bytes": 8736,
+            "sha256": "717bfd72c9d8e8bd4081740a3d3cd5d21ade9556525a584f3a7a42994a554863"
+        },
+        "xlsx/text_excerpts.xlsx": {
+            "bytes": 22147805,
+            "sha256": "317bee8ea0fb1b5a31b4ed93608ab4911fe79ee9635a6044504361aa24dcf523"
+        },
+        "xlsx/volume_parts.xlsx": {
+            "bytes": 14816,
+            "sha256": "9a8a4ad1e2d4bbf855a46d3055dd128d42639b68dd443ac4110ccba74d25e249"
+        },
+        "xlsx/work_authors.xlsx": {
+            "bytes": 745687,
+            "sha256": "f426ab37088cafbd04e3af0439e1c6c8492d169b701a3324e36ae96698934fda"
+        },
+        "xlsx/work_languages.xlsx": {
+            "bytes": 1070829,
+            "sha256": "879d7f4d2545529d76c0e4aea4e6ee65badb814b11ec3508c91a1d845f3bc803"
+        },
+        "xlsx/work_people.xlsx": {
+            "bytes": 1216556,
+            "sha256": "225e642b0d8029c2f77c357ef26cda395ecae8fa9ef1c008643c6a43e4a7a22a"
+        },
+        "xlsx/work_relations.xlsx": {
+            "bytes": 324608,
+            "sha256": "000b6cfcc37d110dcfbe185e0f925a9deaf38a9a4d8f6e5d1e1230ce31b42ff7"
+        },
+        "xlsx/work_subjects.xlsx": {
+            "bytes": 838949,
+            "sha256": "27a100dc7edd37c6bafc715bcc9c976105dcf7065589a4764f8bec60df3f6aaa"
+        },
+        "xlsx/work_text_relations.xlsx": {
+            "bytes": 1575637,
+            "sha256": "1355f6e20ab1152a1a0abed1287b7591c3083453786294971b8bd780866b6d25"
+        },
+        "xlsx/works.xlsx": {
+            "bytes": 21433121,
+            "sha256": "566705bc8ada23830df927ee54a1be9486ad91197d20f1f05df158d89c031010"
+        }
+    }
+}
