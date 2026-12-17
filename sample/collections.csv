@@ -1,0 +1,21 @@
+﻿id,library_id,key,kind,binding,dimensions,folios,paper,script_names,script_style,lines,lines_raw,scribe_id,scribe_name,copy_date_raw,copy_place,basis
+1,1,10030,bound,,,,,,,,,,,,,
+2,1,10071,bound,میشن,15×21سم,,حنایی,نستعلیق مخلوط بشکسته و نسخ,,,,,,1225ق,,"{""binding"":""agreement"",""dimensions"":""agreement"",""paper"":""agreement"",""script_names"":""agreement"",""copy_date_raw"":""agreement""}"
+3,1,10081,bound,,15×21سم,,فرنگی حنایی,نسخ,,23,23 سطر,,,رجب 1314ق,,"{""dimensions"":""agreement"",""paper"":""agreement"",""script_names"":""agreement"",""lines"":""agreement"",""copy_date_raw"":""agreement""}"
+4,1,1009,bound,,,,,,,,,,,,,
+5,1,10103,bound,چرمی,18/5×25/5سم,,,نسخ,جلی,16,16 سطر,,,اوایل قرن 11,,"{""binding"":""single"",""dimensions"":""agreement"",""script_names"":""agreement"",""lines"":""agreement"",""copy_date_raw"":""agreement""}"
+6,1,10108,bound,,19×25سم,,حنایی آهاری,نستعلیق شکسته,,,,,,قرن 11,,"{""dimensions"":""agreement"",""paper"":""fullest"",""script_names"":""agreement"",""copy_date_raw"":""agreement""}"
+7,1,1015,bound,,,,,,,,,,,,,
+8,1,10221,bound,,15×20سم,,فرنگی شکری و نخودی,نسخ,,23,23 سطر,,ابوطالب,,,"{""dimensions"":""agreement"",""paper"":""agreement"",""script_names"":""agreement"",""lines"":""agreement"",""scribe"":""agreement""}"
+9,1,10240,bound,روغنی مذهب,,,نخودی,شکسته نستعلیق,خوش,9,9 سطر,,,,,"{""binding"":""fullest"",""paper"":""agreement"",""script_names"":""agreement"",""lines"":""agreement""}"
+10,1,10243,bound,,,,,,,,,,,,,
+11,1,10260,bound,تیماج,10×16سم,,,نستعلیق,خوش,13,13 سطر,,,960ق,,"{""binding"":""single"",""dimensions"":""agreement"",""script_names"":""agreement"",""lines"":""agreement"",""copy_date_raw"":""agreement""}"
+12,1,10270,bound,میشن سرخ,9/5×14/5سم,,شکری,شکسته نستعلیق,خوش,11,11 سطر,,,قرن 13,,"{""binding"":""agreement"",""dimensions"":""agreement"",""paper"":""single"",""script_names"":""agreement"",""lines"":""agreement"",""copy_date_raw"":""agreement""}"
+13,1,10271,bound,چرمی ضربی,11×19سم,,شکری و زرد,نستعلیق,,16,16 سطر,,,1118ق,,"{""binding"":""fullest"",""dimensions"":""agreement"",""paper"":""single"",""script_names"":""agreement"",""lines"":""agreement"",""copy_date_raw"":""agreement""}"
+14,1,10294,bound,ضربی زری,13/5×20/5سم,,نخودی رنگ ضخیم,نستعلیق,,11,11 سطر,,محمد بهرام,958ق,,"{""binding"":""single"",""dimensions"":""agreement"",""paper"":""fullest"",""script_names"":""agreement"",""lines"":""agreement"",""scribe"":""agreement"",""copy_date_raw"":""agreement""}"
+15,1,10297,bound,تیماج,16×26/5سم,,نخودی آهار مهره,نستعلیق,ممتاز,,,13324,کمال الدین حسین حسینی هروی,رجب966ق,,"{""binding"":""agreement"",""dimensions"":""agreement"",""paper"":""single"",""script_names"":""agreement"",""scribe"":""agreement"",""copy_date_raw"":""agreement""}"
+16,1,10311,bound,تیماج قهوه‌ای,10×15/5سم,,شکری,نستعلیق,,13,13 سطر,,داود,جمادی الاول 1258ق,,"{""binding"":""fullest"",""dimensions"":""agreement"",""paper"":""agreement"",""script_names"":""agreement"",""lines"":""agreement"",""scribe"":""agreement"",""copy_date_raw"":""agreement""}"
+17,1,10314,bound,تیماج مشکی,12×18/5سم,,آبی فرنگی,نستعلیق,,,,7554,علی اکبر بن میرزا اسماعیل سمنانی,,تهران,"{""binding"":""fullest"",""dimensions"":""agreement"",""paper"":""agreement"",""script_names"":""agreement"",""scribe"":""agreement"",""copy_place"":""agreement""}"
+18,1,10317,bound,,,,,,,,,,,,,
+19,1,10334,bound,مقوا,13×20سم,,ترمه حنایی,نستعلیق مخلوط به شکسته,,,,,,قرن 13,,"{""binding"":""agreement"",""dimensions"":""agreement"",""paper"":""fullest"",""script_names"":""agreement"",""copy_date_raw"":""agreement""}"
+20,1,10343,bound,مقوا روکش پارچه,16×25سم,,,,,,,,,,,"{""binding"":""fullest"",""dimensions"":""agreement""}"

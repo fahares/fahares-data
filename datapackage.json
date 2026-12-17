@@ -1,0 +1,2444 @@
+{
+    "name": "fahares",
+    "title": "Fahares open data",
+    "version": "2026-12",
+    "homepage": "https://fahares.net",
+    "licenses": [
+        {
+            "name": "CC-BY-4.0",
+            "path": "https://creativecommons.org/licenses/by/4.0/",
+            "title": "Creative Commons Attribution 4.0"
+        }
+    ],
+    "resources": [
+        {
+            "name": "manuscripts",
+            "path": "csv/manuscripts.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "نسخه‌ها",
+            "description": "نسخه‌های خطی: جای نگه‌داری، اثر، کاتب، تاریخ و جای کتابت، و ویژگی‌های ظاهری.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "url",
+                        "type": "string",
+                        "title": "نشانی در فهارس"
+                    },
+                    {
+                        "name": "work_id",
+                        "type": "integer",
+                        "title": "اثر"
+                    },
+                    {
+                        "name": "library_id",
+                        "type": "integer",
+                        "title": "کتابخانه"
+                    },
+                    {
+                        "name": "collection_id",
+                        "type": "integer",
+                        "title": "مجموعه"
+                    },
+                    {
+                        "name": "scribe_id",
+                        "type": "integer",
+                        "title": "کاتب"
+                    },
+                    {
+                        "name": "scribe_name",
+                        "type": "string",
+                        "title": "نام کاتب چنان‌که در فهرست آمده"
+                    },
+                    {
+                        "name": "has_other_scribes",
+                        "type": "boolean",
+                        "title": "کاتبان دیگر دارد"
+                    },
+                    {
+                        "name": "city",
+                        "type": "string",
+                        "title": "شهر کتابخانه"
+                    },
+                    {
+                        "name": "library",
+                        "type": "string",
+                        "title": "نام کتابخانه چنان‌که در فهرست آمده"
+                    },
+                    {
+                        "name": "shelfmark",
+                        "type": "string",
+                        "title": "شمارۀ نسخه"
+                    },
+                    {
+                        "name": "is_bika",
+                        "type": "boolean",
+                        "title": "بی‌کاتب (بی‌کا)"
+                    },
+                    {
+                        "name": "is_bita",
+                        "type": "boolean",
+                        "title": "بی‌تاریخ (بی‌تا)"
+                    },
+                    {
+                        "name": "is_autograph",
+                        "type": "boolean",
+                        "title": "دستخط مؤلف"
+                    },
+                    {
+                        "name": "autograph_hedge",
+                        "type": "string",
+                        "title": "تردید در دستخط مؤلف"
+                    },
+                    {
+                        "name": "copy_date_raw",
+                        "type": "string",
+                        "title": "تاریخ کتابت چنان‌که در فهرست آمده"
+                    },
+                    {
+                        "name": "copy_date_hijri_year",
+                        "type": "integer",
+                        "title": "سال کتابت (قمری)"
+                    },
+                    {
+                        "name": "copy_date_from",
+                        "type": "integer",
+                        "title": "آغاز بازۀ تاریخ کتابت"
+                    },
+                    {
+                        "name": "copy_date_to",
+                        "type": "integer",
+                        "title": "پایان بازۀ تاریخ کتابت"
+                    },
+                    {
+                        "name": "copy_date_kind",
+                        "type": "string",
+                        "title": "گونۀ تاریخ کتابت"
+                    },
+                    {
+                        "name": "copy_date_start_to",
+                        "type": "integer",
+                        "title": "پایان آغازِ بازه"
+                    },
+                    {
+                        "name": "copy_date_end_from",
+                        "type": "integer",
+                        "title": "آغاز پایانِ بازه"
+                    },
+                    {
+                        "name": "copy_date_certainty",
+                        "type": "string",
+                        "title": "قطعیت تاریخ کتابت"
+                    },
+                    {
+                        "name": "copy_date_hedge_raw",
+                        "type": "string",
+                        "title": "واژۀ تردید تاریخ کتابت"
+                    },
+                    {
+                        "name": "copy_date_note",
+                        "type": "string",
+                        "title": "یادداشت تاریخ کتابت"
+                    },
+                    {
+                        "name": "copy_place",
+                        "type": "string",
+                        "title": "جای کتابت"
+                    },
+                    {
+                        "name": "copy_city",
+                        "type": "string",
+                        "title": "شهر کتابت"
+                    },
+                    {
+                        "name": "copy_region",
+                        "type": "string",
+                        "title": "ناحیۀ کتابت"
+                    },
+                    {
+                        "name": "commissioned_by",
+                        "type": "string",
+                        "title": "سفارش‌دهنده"
+                    },
+                    {
+                        "name": "script_names",
+                        "type": "string",
+                        "title": "خط"
+                    },
+                    {
+                        "name": "script_style",
+                        "type": "string",
+                        "title": "شیوۀ خط"
+                    },
+                    {
+                        "name": "folios",
+                        "type": "integer",
+                        "title": "شمار برگ"
+                    },
+                    {
+                        "name": "pages",
+                        "type": "integer",
+                        "title": "شمار صفحه"
+                    },
+                    {
+                        "name": "extent_raw",
+                        "type": "string",
+                        "title": "اندازۀ متن چنان‌که در فهرست آمده"
+                    },
+                    {
+                        "name": "range_from",
+                        "type": "string",
+                        "title": "آغاز جای در مجموعه"
+                    },
+                    {
+                        "name": "range_to",
+                        "type": "string",
+                        "title": "پایان جای در مجموعه"
+                    },
+                    {
+                        "name": "range_from_number",
+                        "type": "integer",
+                        "title": "آغاز جای در مجموعه (عدد)"
+                    },
+                    {
+                        "name": "range_to_number",
+                        "type": "integer",
+                        "title": "پایان جای در مجموعه (عدد)"
+                    },
+                    {
+                        "name": "lines",
+                        "type": "integer",
+                        "title": "شمار سطر"
+                    },
+                    {
+                        "name": "lines_raw",
+                        "type": "string",
+                        "title": "سطر چنان‌که در فهرست آمده"
+                    },
+                    {
+                        "name": "line_counts",
+                        "type": "array",
+                        "title": "شمارهای سطر"
+                    },
+                    {
+                        "name": "dimensions",
+                        "type": "string",
+                        "title": "اندازه"
+                    },
+                    {
+                        "name": "paper",
+                        "type": "string",
+                        "title": "کاغذ"
+                    },
+                    {
+                        "name": "binding",
+                        "type": "string",
+                        "title": "جلد"
+                    },
+                    {
+                        "name": "incipit_text",
+                        "type": "string",
+                        "title": "آغاز"
+                    },
+                    {
+                        "name": "explicit_text",
+                        "type": "string",
+                        "title": "انجام"
+                    },
+                    {
+                        "name": "is_corrected",
+                        "type": "boolean",
+                        "title": "تصحیح‌شده"
+                    },
+                    {
+                        "name": "has_marginal_notes",
+                        "type": "boolean",
+                        "title": "حاشیه دارد"
+                    },
+                    {
+                        "name": "is_ruled",
+                        "type": "boolean",
+                        "title": "جدول‌کشی‌شده"
+                    },
+                    {
+                        "name": "has_catchwords",
+                        "type": "boolean",
+                        "title": "رکابه دارد"
+                    },
+                    {
+                        "name": "is_facsimile",
+                        "type": "boolean",
+                        "title": "نسخۀ عکسی"
+                    },
+                    {
+                        "name": "is_collated",
+                        "type": "boolean",
+                        "title": "مقابله‌شده"
+                    },
+                    {
+                        "name": "is_illuminated",
+                        "type": "boolean",
+                        "title": "تذهیب‌شده"
+                    },
+                    {
+                        "name": "is_illustrated",
+                        "type": "boolean",
+                        "title": "مصور"
+                    },
+                    {
+                        "name": "has_author_marginalia",
+                        "type": "boolean",
+                        "title": "حاشیۀ مؤلف دارد"
+                    },
+                    {
+                        "name": "copied_from_author_copy",
+                        "type": "boolean",
+                        "title": "از نسخۀ مؤلف کتابت‌شده"
+                    },
+                    {
+                        "name": "collated_with_author_copy",
+                        "type": "boolean",
+                        "title": "با نسخۀ مؤلف مقابله‌شده"
+                    },
+                    {
+                        "name": "corrected_by_author",
+                        "type": "boolean",
+                        "title": "به دست مؤلف تصحیح‌شده"
+                    },
+                    {
+                        "name": "ownership_and_seals",
+                        "type": "array",
+                        "title": "تملک‌ها و مهرها"
+                    },
+                    {
+                        "name": "residual_notes",
+                        "type": "array",
+                        "title": "یادداشت‌های دیگر فهرست"
+                    },
+                    {
+                        "name": "editorial_notes",
+                        "type": "array",
+                        "title": "یادداشت‌های ویرایشی"
+                    },
+                    {
+                        "name": "record_origin",
+                        "type": "string",
+                        "title": "مأخذ رکورد (فهرست برخطی که رکورد از آن آمده)"
+                    },
+                    {
+                        "name": "online_record_id",
+                        "type": "string",
+                        "title": "شناسۀ رکورد در آن فهرست"
+                    },
+                    {
+                        "name": "online_record_url",
+                        "type": "string",
+                        "title": "نشانی رکورد در آن فهرست"
+                    },
+                    {
+                        "name": "updated_at",
+                        "type": "datetime",
+                        "title": "آخرین تغییر"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "works",
+            "path": "csv/works.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "آثار",
+            "description": "آثار (کتاب‌ها و رساله‌ها): عنوان، پدیدآور، زمان و جای تألیف، زبان و موضوع.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "url",
+                        "type": "string",
+                        "title": "نشانی در فهارس"
+                    },
+                    {
+                        "name": "author_id",
+                        "type": "integer",
+                        "title": "پدیدآور"
+                    },
+                    {
+                        "name": "author_name",
+                        "type": "string",
+                        "title": "نام پدیدآور چنان‌که در منبع آمده"
+                    },
+                    {
+                        "name": "has_other_authors",
+                        "type": "boolean",
+                        "title": "پدیدآوران دیگر دارد"
+                    },
+                    {
+                        "name": "primary_title",
+                        "type": "string",
+                        "title": "عنوان"
+                    },
+                    {
+                        "name": "alternative_titles",
+                        "type": "array",
+                        "title": "عنوان‌های دیگر"
+                    },
+                    {
+                        "name": "transliteration",
+                        "type": "string",
+                        "title": "آوانویسی"
+                    },
+                    {
+                        "name": "composition_date_raw",
+                        "type": "string",
+                        "title": "تاریخ تألیف چنان‌که در منبع آمده"
+                    },
+                    {
+                        "name": "composition_year_hijri",
+                        "type": "integer",
+                        "title": "سال تألیف (قمری)"
+                    },
+                    {
+                        "name": "composition_date_from",
+                        "type": "integer",
+                        "title": "آغاز بازۀ تاریخ تألیف"
+                    },
+                    {
+                        "name": "composition_date_to",
+                        "type": "integer",
+                        "title": "پایان بازۀ تاریخ تألیف"
+                    },
+                    {
+                        "name": "composition_date_kind",
+                        "type": "string",
+                        "title": "گونۀ تاریخ تألیف"
+                    },
+                    {
+                        "name": "composition_date_start_to",
+                        "type": "integer",
+                        "title": "پایان آغازِ بازه"
+                    },
+                    {
+                        "name": "composition_date_end_from",
+                        "type": "integer",
+                        "title": "آغاز پایانِ بازه"
+                    },
+                    {
+                        "name": "composition_date_certainty",
+                        "type": "string",
+                        "title": "قطعیت تاریخ تألیف"
+                    },
+                    {
+                        "name": "composition_date_hedge_raw",
+                        "type": "string",
+                        "title": "واژۀ تردید تاریخ تألیف"
+                    },
+                    {
+                        "name": "work_form",
+                        "type": "string",
+                        "title": "قالب (نثر، نظم…)"
+                    },
+                    {
+                        "name": "subject_summary",
+                        "type": "string",
+                        "title": "موضوع چنان‌که در منبع آمده"
+                    },
+                    {
+                        "name": "language_summary",
+                        "type": "string",
+                        "title": "زبان چنان‌که در منبع آمده"
+                    },
+                    {
+                        "name": "incipit_text",
+                        "type": "string",
+                        "title": "آغاز"
+                    },
+                    {
+                        "name": "explicit_text",
+                        "type": "string",
+                        "title": "انجام"
+                    },
+                    {
+                        "name": "description",
+                        "type": "string",
+                        "title": "توضیح"
+                    },
+                    {
+                        "name": "entry_status",
+                        "type": "string",
+                        "title": "وضع شناسایی اثر"
+                    },
+                    {
+                        "name": "print_info",
+                        "type": "string",
+                        "title": "چاپ"
+                    },
+                    {
+                        "name": "dedication",
+                        "type": "string",
+                        "title": "اهدا"
+                    },
+                    {
+                        "name": "composition_place",
+                        "type": "string",
+                        "title": "جای تألیف"
+                    },
+                    {
+                        "name": "composition_city",
+                        "type": "string",
+                        "title": "شهر تألیف"
+                    },
+                    {
+                        "name": "composition_region",
+                        "type": "string",
+                        "title": "ناحیۀ تألیف"
+                    },
+                    {
+                        "name": "updated_at",
+                        "type": "datetime",
+                        "title": "آخرین تغییر"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "people",
+            "path": "csv/people.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "اشخاص",
+            "description": "پدیدآوران، کاتبان و دیگر اشخاص: نام‌ها، تاریخ‌ها، نقش‌ها و شناسه‌های مستند (VIAF و مانند آن).",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "url",
+                        "type": "string",
+                        "title": "نشانی در فهارس"
+                    },
+                    {
+                        "name": "name",
+                        "type": "string",
+                        "title": "نام"
+                    },
+                    {
+                        "name": "name_ar",
+                        "type": "string",
+                        "title": "نام به املای عربی"
+                    },
+                    {
+                        "name": "name_ar_source",
+                        "type": "string",
+                        "title": "مأخذ نام عربی (manual دستی، rule قاعده، model مدل زبانی)"
+                    },
+                    {
+                        "name": "aliases",
+                        "type": "array",
+                        "title": "نام‌های دیگر"
+                    },
+                    {
+                        "name": "aliases_ar",
+                        "type": "object",
+                        "title": "املای عربی نام‌های دیگر"
+                    },
+                    {
+                        "name": "alias_transliterations",
+                        "type": "object",
+                        "title": "آوانویسی نام‌های دیگر"
+                    },
+                    {
+                        "name": "transliteration",
+                        "type": "string",
+                        "title": "آوانویسی"
+                    },
+                    {
+                        "name": "birth_year_hijri",
+                        "type": "integer",
+                        "title": "سال زادن (قمری)"
+                    },
+                    {
+                        "name": "death_year_hijri",
+                        "type": "integer",
+                        "title": "سال درگذشت (قمری)"
+                    },
+                    {
+                        "name": "century_hijri",
+                        "type": "integer",
+                        "title": "سدۀ زندگی (قمری)"
+                    },
+                    {
+                        "name": "death_year_gregorian",
+                        "type": "integer",
+                        "title": "سال درگذشت (میلادی)"
+                    },
+                    {
+                        "name": "life_dates_raw",
+                        "type": "string",
+                        "title": "تاریخ‌های زندگی چنان‌که در منبع آمده"
+                    },
+                    {
+                        "name": "death_from",
+                        "type": "integer",
+                        "title": "آغاز بازۀ درگذشت"
+                    },
+                    {
+                        "name": "death_to",
+                        "type": "integer",
+                        "title": "پایان بازۀ درگذشت"
+                    },
+                    {
+                        "name": "death_kind",
+                        "type": "string",
+                        "title": "گونۀ تاریخ درگذشت"
+                    },
+                    {
+                        "name": "death_start_to",
+                        "type": "integer",
+                        "title": "پایان آغازِ بازه"
+                    },
+                    {
+                        "name": "death_end_from",
+                        "type": "integer",
+                        "title": "آغاز پایانِ بازه"
+                    },
+                    {
+                        "name": "death_certainty",
+                        "type": "string",
+                        "title": "قطعیت تاریخ درگذشت"
+                    },
+                    {
+                        "name": "death_hedge_raw",
+                        "type": "string",
+                        "title": "واژۀ تردید تاریخ درگذشت"
+                    },
+                    {
+                        "name": "bio_notes",
+                        "type": "string",
+                        "title": "یادداشت زندگی‌نامه"
+                    },
+                    {
+                        "name": "is_author",
+                        "type": "boolean",
+                        "title": "پدیدآور"
+                    },
+                    {
+                        "name": "is_scribe",
+                        "type": "boolean",
+                        "title": "کاتب"
+                    },
+                    {
+                        "name": "is_translator",
+                        "type": "boolean",
+                        "title": "مترجم"
+                    },
+                    {
+                        "name": "is_donor",
+                        "type": "boolean",
+                        "title": "واقف یا اهداکننده"
+                    },
+                    {
+                        "name": "scribed_from",
+                        "type": "integer",
+                        "title": "نخستین سال کتابت"
+                    },
+                    {
+                        "name": "scribed_to",
+                        "type": "integer",
+                        "title": "واپسین سال کتابت"
+                    },
+                    {
+                        "name": "authority_ids",
+                        "type": "object",
+                        "title": "شناسه‌های مستند"
+                    },
+                    {
+                        "name": "updated_at",
+                        "type": "datetime",
+                        "title": "آخرین تغییر"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "libraries",
+            "path": "csv/libraries.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "کتابخانه‌ها",
+            "description": "کتابخانه‌ها و گنجینه‌هایی که نسخه‌ها در آن‌ها نگه‌داری می‌شود.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "url",
+                        "type": "string",
+                        "title": "نشانی در فهارس"
+                    },
+                    {
+                        "name": "name",
+                        "type": "string",
+                        "title": "نام"
+                    },
+                    {
+                        "name": "full_name",
+                        "type": "string",
+                        "title": "نام کامل"
+                    },
+                    {
+                        "name": "aliases",
+                        "type": "array",
+                        "title": "نام‌های دیگر"
+                    },
+                    {
+                        "name": "city",
+                        "type": "string",
+                        "title": "شهر"
+                    },
+                    {
+                        "name": "country",
+                        "type": "string",
+                        "title": "کشور"
+                    },
+                    {
+                        "name": "description",
+                        "type": "string",
+                        "title": "توضیح"
+                    },
+                    {
+                        "name": "links",
+                        "type": "array",
+                        "title": "پیوندها"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "subjects",
+            "path": "csv/subjects.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "موضوع‌ها",
+            "description": "موضوع‌های آثار، با موضوع بالادست.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "url",
+                        "type": "string",
+                        "title": "نشانی در فهارس"
+                    },
+                    {
+                        "name": "name",
+                        "type": "string",
+                        "title": "نام"
+                    },
+                    {
+                        "name": "parent_id",
+                        "type": "integer",
+                        "title": "موضوع بالادست"
+                    },
+                    {
+                        "name": "description",
+                        "type": "string",
+                        "title": "توضیح"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "languages",
+            "path": "csv/languages.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "زبان‌ها",
+            "description": "زبان‌های آثار.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "name",
+                        "type": "string",
+                        "title": "نام"
+                    },
+                    {
+                        "name": "code",
+                        "type": "string",
+                        "title": "کد"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "scripts",
+            "path": "csv/scripts.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "خط‌ها",
+            "description": "خط‌های نسخه‌ها.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "name",
+                        "type": "string",
+                        "title": "نام"
+                    },
+                    {
+                        "name": "description",
+                        "type": "string",
+                        "title": "توضیح"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "collections",
+            "path": "csv/collections.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "مجموعه‌ها",
+            "description": "مجموعه‌ها: چند رساله در یک جلد، با ویژگی‌های مشترکشان.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "library_id",
+                        "type": "integer",
+                        "title": "کتابخانه"
+                    },
+                    {
+                        "name": "key",
+                        "type": "string",
+                        "title": "شمارۀ مجموعه"
+                    },
+                    {
+                        "name": "kind",
+                        "type": "string",
+                        "title": "گونه"
+                    },
+                    {
+                        "name": "binding",
+                        "type": "string",
+                        "title": "جلد"
+                    },
+                    {
+                        "name": "dimensions",
+                        "type": "string",
+                        "title": "اندازه"
+                    },
+                    {
+                        "name": "folios",
+                        "type": "integer",
+                        "title": "شمار برگ"
+                    },
+                    {
+                        "name": "paper",
+                        "type": "string",
+                        "title": "کاغذ"
+                    },
+                    {
+                        "name": "script_names",
+                        "type": "string",
+                        "title": "خط"
+                    },
+                    {
+                        "name": "script_style",
+                        "type": "string",
+                        "title": "شیوۀ خط"
+                    },
+                    {
+                        "name": "lines",
+                        "type": "integer",
+                        "title": "شمار سطر"
+                    },
+                    {
+                        "name": "lines_raw",
+                        "type": "string",
+                        "title": "سطر چنان‌که در فهرست آمده"
+                    },
+                    {
+                        "name": "scribe_id",
+                        "type": "integer",
+                        "title": "کاتب"
+                    },
+                    {
+                        "name": "scribe_name",
+                        "type": "string",
+                        "title": "نام کاتب"
+                    },
+                    {
+                        "name": "copy_date_raw",
+                        "type": "string",
+                        "title": "تاریخ کتابت"
+                    },
+                    {
+                        "name": "copy_place",
+                        "type": "string",
+                        "title": "جای کتابت"
+                    },
+                    {
+                        "name": "basis",
+                        "type": "string",
+                        "title": "پایۀ شناختن مجموعه"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "collection_readings",
+            "path": "csv/collection_readings.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "رساله‌های مجموعه‌ها",
+            "description": "نسخه‌های هر مجموعه و ترتیبشان.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "collection_id",
+                        "type": "integer",
+                        "title": "مجموعه"
+                    },
+                    {
+                        "name": "manuscript_id",
+                        "type": "integer",
+                        "title": "نسخه"
+                    },
+                    {
+                        "name": "kind",
+                        "type": "string",
+                        "title": "گونه"
+                    },
+                    {
+                        "name": "ref",
+                        "type": "string",
+                        "title": "جای در مجموعه"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "manuscript_scribes",
+            "path": "csv/manuscript_scribes.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "کاتبان نسخه‌ها",
+            "description": "کاتب یا کاتبان هر نسخه.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "manuscript_id",
+                        "type": "integer",
+                        "title": "نسخه"
+                    },
+                    {
+                        "name": "person_id",
+                        "type": "integer",
+                        "title": "شخص"
+                    },
+                    {
+                        "name": "name",
+                        "type": "string",
+                        "title": "نام چنان‌که در فهرست آمده"
+                    },
+                    {
+                        "name": "position",
+                        "type": "integer",
+                        "title": "ترتیب"
+                    },
+                    {
+                        "name": "note",
+                        "type": "string",
+                        "title": "یادداشت"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "manuscript_people",
+            "path": "csv/manuscript_people.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "اشخاص دیگر نسخه‌ها",
+            "description": "اشخاص دیگر هر نسخه به نقششان: مالک، واقف، مصحح و مانند آن.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "manuscript_id",
+                        "type": "integer",
+                        "title": "نسخه"
+                    },
+                    {
+                        "name": "person_id",
+                        "type": "integer",
+                        "title": "شخص"
+                    },
+                    {
+                        "name": "name",
+                        "type": "string",
+                        "title": "نام چنان‌که در فهرست آمده"
+                    },
+                    {
+                        "name": "role",
+                        "type": "string",
+                        "title": "نقش"
+                    },
+                    {
+                        "name": "label_raw",
+                        "type": "string",
+                        "title": "عبارت فهرست"
+                    },
+                    {
+                        "name": "note",
+                        "type": "string",
+                        "title": "یادداشت"
+                    },
+                    {
+                        "name": "position",
+                        "type": "integer",
+                        "title": "ترتیب"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "manuscript_scripts",
+            "path": "csv/manuscript_scripts.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "خط نسخه‌ها",
+            "description": "خط یا خط‌های هر نسخه.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "manuscript_id",
+                        "type": "integer",
+                        "title": "نسخه"
+                    },
+                    {
+                        "name": "script_id",
+                        "type": "integer",
+                        "title": "خط"
+                    },
+                    {
+                        "name": "is_primary",
+                        "type": "boolean",
+                        "title": "خط اصلی"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "work_authors",
+            "path": "csv/work_authors.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "پدیدآوران آثار",
+            "description": "پدیدآور یا پدیدآوران هر اثر.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "work_id",
+                        "type": "integer",
+                        "title": "اثر"
+                    },
+                    {
+                        "name": "person_id",
+                        "type": "integer",
+                        "title": "شخص"
+                    },
+                    {
+                        "name": "name",
+                        "type": "string",
+                        "title": "نام چنان‌که در منبع آمده"
+                    },
+                    {
+                        "name": "position",
+                        "type": "integer",
+                        "title": "ترتیب"
+                    },
+                    {
+                        "name": "note",
+                        "type": "string",
+                        "title": "یادداشت"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "work_people",
+            "path": "csv/work_people.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "اشخاص دیگر آثار",
+            "description": "اشخاص دیگر هر اثر به نقششان: مترجم، شارح، مهدی‌الیه و مانند آن.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "work_id",
+                        "type": "integer",
+                        "title": "اثر"
+                    },
+                    {
+                        "name": "person_id",
+                        "type": "integer",
+                        "title": "شخص"
+                    },
+                    {
+                        "name": "name",
+                        "type": "string",
+                        "title": "نام چنان‌که در منبع آمده"
+                    },
+                    {
+                        "name": "role",
+                        "type": "string",
+                        "title": "نقش"
+                    },
+                    {
+                        "name": "label_raw",
+                        "type": "string",
+                        "title": "عبارت منبع"
+                    },
+                    {
+                        "name": "note",
+                        "type": "string",
+                        "title": "یادداشت"
+                    },
+                    {
+                        "name": "position",
+                        "type": "integer",
+                        "title": "ترتیب"
+                    },
+                    {
+                        "name": "certainty",
+                        "type": "string",
+                        "title": "قطعیت"
+                    },
+                    {
+                        "name": "hedge_raw",
+                        "type": "string",
+                        "title": "واژۀ تردید"
+                    },
+                    {
+                        "name": "source_entry_id",
+                        "type": "integer",
+                        "title": "ارجاع"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "work_languages",
+            "path": "csv/work_languages.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "زبان آثار",
+            "description": "زبان یا زبان‌های هر اثر.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "work_id",
+                        "type": "integer",
+                        "title": "اثر"
+                    },
+                    {
+                        "name": "language_id",
+                        "type": "integer",
+                        "title": "زبان"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "work_subjects",
+            "path": "csv/work_subjects.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "موضوع آثار",
+            "description": "موضوع یا موضوع‌های هر اثر.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "work_id",
+                        "type": "integer",
+                        "title": "اثر"
+                    },
+                    {
+                        "name": "subject_id",
+                        "type": "integer",
+                        "title": "موضوع"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "work_relations",
+            "path": "csv/work_relations.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "روابط آثار",
+            "description": "رابطۀ اثرها با هم: شرح، حاشیه، ترجمه، تلخیص و مانند آن.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "work_id",
+                        "type": "integer",
+                        "title": "اثر"
+                    },
+                    {
+                        "name": "related_work_id",
+                        "type": "integer",
+                        "title": "اثر وابسته"
+                    },
+                    {
+                        "name": "type",
+                        "type": "string",
+                        "title": "گونۀ رابطه"
+                    },
+                    {
+                        "name": "note",
+                        "type": "string",
+                        "title": "یادداشت"
+                    },
+                    {
+                        "name": "source",
+                        "type": "string",
+                        "title": "مأخذ رابطه"
+                    },
+                    {
+                        "name": "confidence",
+                        "type": "integer",
+                        "title": "اطمینان"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "manuscript_relations",
+            "path": "csv/manuscript_relations.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "روابط نسخه‌ها",
+            "description": "رابطۀ نسخه‌ها با هم: رونوشت، مقابله و مانند آن.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "manuscript_id",
+                        "type": "integer",
+                        "title": "نسخه"
+                    },
+                    {
+                        "name": "related_manuscript_id",
+                        "type": "integer",
+                        "title": "نسخۀ وابسته"
+                    },
+                    {
+                        "name": "type",
+                        "type": "string",
+                        "title": "گونۀ رابطه"
+                    },
+                    {
+                        "name": "note",
+                        "type": "string",
+                        "title": "یادداشت"
+                    },
+                    {
+                        "name": "source",
+                        "type": "string",
+                        "title": "مأخذ رابطه"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "person_periods",
+            "path": "csv/person_periods.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "دوره‌های زندگی اشخاص",
+            "description": "دوره‌هایی از زندگی اشخاص در شهرها (اقامت، تحصیل، سفر…)، فقط آنچه بازبینی و تأیید شده.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "person_id",
+                        "type": "integer",
+                        "title": "شخص"
+                    },
+                    {
+                        "name": "kind",
+                        "type": "string",
+                        "title": "گونه"
+                    },
+                    {
+                        "name": "origin",
+                        "type": "string",
+                        "title": "مأخذ"
+                    },
+                    {
+                        "name": "place",
+                        "type": "string",
+                        "title": "جای"
+                    },
+                    {
+                        "name": "city",
+                        "type": "string",
+                        "title": "شهر"
+                    },
+                    {
+                        "name": "region",
+                        "type": "string",
+                        "title": "ناحیه"
+                    },
+                    {
+                        "name": "period_from",
+                        "type": "integer",
+                        "title": "آغاز (قمری)"
+                    },
+                    {
+                        "name": "period_to",
+                        "type": "integer",
+                        "title": "پایان (قمری)"
+                    },
+                    {
+                        "name": "period_kind",
+                        "type": "string",
+                        "title": "گونۀ بازه"
+                    },
+                    {
+                        "name": "period_start_to",
+                        "type": "integer",
+                        "title": "پایان آغازِ بازه"
+                    },
+                    {
+                        "name": "period_end_from",
+                        "type": "integer",
+                        "title": "آغاز پایانِ بازه"
+                    },
+                    {
+                        "name": "period_certainty",
+                        "type": "string",
+                        "title": "قطعیت"
+                    },
+                    {
+                        "name": "period_hedge_raw",
+                        "type": "string",
+                        "title": "واژۀ تردید"
+                    },
+                    {
+                        "name": "note",
+                        "type": "string",
+                        "title": "یادداشت"
+                    },
+                    {
+                        "name": "source_entry_id",
+                        "type": "integer",
+                        "title": "ارجاع"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "redirects",
+            "path": "csv/redirects.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "شناسه‌های ادغام‌شده",
+            "description": "رکوردی که در رکورد دیگری ادغام شده: شناسۀ کهنه به شناسۀ ماندگار.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "entity_type",
+                        "type": "string",
+                        "title": "گونۀ رکورد (cataloger_to_library: فهرست‌نگاری که کتابخانه بود)"
+                    },
+                    {
+                        "name": "old_id",
+                        "type": "integer",
+                        "title": "شناسۀ کهنه"
+                    },
+                    {
+                        "name": "target_id",
+                        "type": "integer",
+                        "title": "شناسۀ ماندگار"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "sources",
+            "path": "csv/sources.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "منابع",
+            "description": "منابع: فهرست‌های نسخه‌ها، کتاب‌شناسی‌ها، زندگی‌نامه‌ها و فهرست‌های برخط.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "url",
+                        "type": "string",
+                        "title": "نشانی در فهارس"
+                    },
+                    {
+                        "name": "code",
+                        "type": "string",
+                        "title": "کد"
+                    },
+                    {
+                        "name": "kind",
+                        "type": "string",
+                        "title": "گونه"
+                    },
+                    {
+                        "name": "secondhand",
+                        "type": "boolean",
+                        "title": "مأخذ دست دوم (برگرفته از منابع دیگر، مانند فنخا)"
+                    },
+                    {
+                        "name": "title",
+                        "type": "string",
+                        "title": "عنوان"
+                    },
+                    {
+                        "name": "short_name",
+                        "type": "string",
+                        "title": "نام کوتاه"
+                    },
+                    {
+                        "name": "library_id",
+                        "type": "integer",
+                        "title": "کتابخانه"
+                    },
+                    {
+                        "name": "edition_of_id",
+                        "type": "integer",
+                        "title": "چاپی دیگر از منبع"
+                    },
+                    {
+                        "name": "edition_label",
+                        "type": "string",
+                        "title": "نام چاپ"
+                    },
+                    {
+                        "name": "compiler",
+                        "type": "string",
+                        "title": "پدیدآور"
+                    },
+                    {
+                        "name": "publisher",
+                        "type": "string",
+                        "title": "ناشر"
+                    },
+                    {
+                        "name": "publication_place",
+                        "type": "string",
+                        "title": "جای نشر"
+                    },
+                    {
+                        "name": "publication_year",
+                        "type": "string",
+                        "title": "سال نشر"
+                    },
+                    {
+                        "name": "volumes_count",
+                        "type": "integer",
+                        "title": "شمار جلد"
+                    },
+                    {
+                        "name": "unit",
+                        "type": "string",
+                        "title": "واحد شماره‌گذاری (صفحه یا ستون)"
+                    },
+                    {
+                        "name": "description",
+                        "type": "string",
+                        "title": "توضیح"
+                    },
+                    {
+                        "name": "language",
+                        "type": "string",
+                        "title": "زبان"
+                    },
+                    {
+                        "name": "links",
+                        "type": "array",
+                        "title": "پیوندها"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "source_volumes",
+            "path": "csv/source_volumes.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "جلدهای منابع",
+            "description": "جلدهای هر منبع.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "source_id",
+                        "type": "integer",
+                        "title": "منبع"
+                    },
+                    {
+                        "name": "volume_number",
+                        "type": "integer",
+                        "title": "شمارۀ جلد"
+                    },
+                    {
+                        "name": "title",
+                        "type": "string",
+                        "title": "عنوان"
+                    },
+                    {
+                        "name": "edition_of_id",
+                        "type": "integer",
+                        "title": "چاپی دیگر از جلد"
+                    },
+                    {
+                        "name": "edition_label",
+                        "type": "string",
+                        "title": "نام چاپ"
+                    },
+                    {
+                        "name": "publisher",
+                        "type": "string",
+                        "title": "ناشر"
+                    },
+                    {
+                        "name": "publication_place",
+                        "type": "string",
+                        "title": "جای نشر"
+                    },
+                    {
+                        "name": "publication_year",
+                        "type": "string",
+                        "title": "سال نشر"
+                    },
+                    {
+                        "name": "pages_count",
+                        "type": "integer",
+                        "title": "شمار صفحه"
+                    },
+                    {
+                        "name": "page_first",
+                        "type": "integer",
+                        "title": "نخستین صفحه"
+                    },
+                    {
+                        "name": "page_last",
+                        "type": "integer",
+                        "title": "واپسین صفحه"
+                    },
+                    {
+                        "name": "manuscripts_range",
+                        "type": "string",
+                        "title": "بازۀ شمارۀ نسخه‌ها"
+                    },
+                    {
+                        "name": "source_url",
+                        "type": "string",
+                        "title": "نشانی جلد در وب"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "volume_parts",
+            "path": "csv/volume_parts.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "بخش‌های کتابخانه‌ای جلدها",
+            "description": "جلدی که فهرست چند کتابخانه است: هر بخش و کتابخانه‌اش.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "source_volume_id",
+                        "type": "integer",
+                        "title": "جلد"
+                    },
+                    {
+                        "name": "library_id",
+                        "type": "integer",
+                        "title": "کتابخانه"
+                    },
+                    {
+                        "name": "title",
+                        "type": "string",
+                        "title": "عنوان"
+                    },
+                    {
+                        "name": "page_first",
+                        "type": "integer",
+                        "title": "نخستین صفحه"
+                    },
+                    {
+                        "name": "page_last",
+                        "type": "integer",
+                        "title": "واپسین صفحه"
+                    },
+                    {
+                        "name": "sort",
+                        "type": "integer",
+                        "title": "ترتیب"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "catalogers",
+            "path": "csv/catalogers.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "فهرست‌نگاران",
+            "description": "فهرست‌نگاران و پدیدآوران منابع.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "url",
+                        "type": "string",
+                        "title": "نشانی در فهارس"
+                    },
+                    {
+                        "name": "name",
+                        "type": "string",
+                        "title": "نام"
+                    },
+                    {
+                        "name": "bio",
+                        "type": "string",
+                        "title": "زندگی‌نامه"
+                    },
+                    {
+                        "name": "birth_year_solar",
+                        "type": "integer",
+                        "title": "سال زادن (شمسی)"
+                    },
+                    {
+                        "name": "death_year_solar",
+                        "type": "integer",
+                        "title": "سال درگذشت (شمسی)"
+                    },
+                    {
+                        "name": "birth_year_hijri",
+                        "type": "integer",
+                        "title": "سال زادن (قمری)"
+                    },
+                    {
+                        "name": "death_year_hijri",
+                        "type": "integer",
+                        "title": "سال درگذشت (قمری)"
+                    },
+                    {
+                        "name": "person_id",
+                        "type": "integer",
+                        "title": "شخص"
+                    },
+                    {
+                        "name": "links",
+                        "type": "array",
+                        "title": "پیوندها"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "cataloger_volumes",
+            "path": "csv/cataloger_volumes.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "فهرست‌نگاران جلدها",
+            "description": "فهرست‌نگاران هر جلد منبع.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "source_volume_id",
+                        "type": "integer",
+                        "title": "جلد"
+                    },
+                    {
+                        "name": "cataloger_id",
+                        "type": "integer",
+                        "title": "فهرست‌نگار"
+                    },
+                    {
+                        "name": "role",
+                        "type": "string",
+                        "title": "نقش"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "cataloger_volume_parts",
+            "path": "csv/cataloger_volume_parts.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "فهرست‌نگاران بخش‌ها",
+            "description": "فهرست‌نگاران هر بخش کتابخانه‌ای یک جلد.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "volume_part_id",
+                        "type": "integer",
+                        "title": "بخش"
+                    },
+                    {
+                        "name": "cataloger_id",
+                        "type": "integer",
+                        "title": "فهرست‌نگار"
+                    },
+                    {
+                        "name": "role",
+                        "type": "string",
+                        "title": "نقش"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "cataloger_sources",
+            "path": "csv/cataloger_sources.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "فهرست‌نگاران منابع",
+            "description": "پدیدآوران منابع کتاب‌شناختی و زندگی‌نامه‌ای.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "source_id",
+                        "type": "integer",
+                        "title": "منبع"
+                    },
+                    {
+                        "name": "cataloger_id",
+                        "type": "integer",
+                        "title": "فهرست‌نگار"
+                    },
+                    {
+                        "name": "role",
+                        "type": "string",
+                        "title": "نقش"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "source_items",
+            "path": "csv/source_items.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "مدخل‌های چاپی منابع",
+            "description": "مدخل‌های کتاب‌شناسی‌ها و زندگی‌نامه‌ها چنان‌که چاپ شده‌اند: عنوان، پدیدآور، جلد و صفحه. متن مدخل‌ها در این انتشار نیست.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "source_id",
+                        "type": "integer",
+                        "title": "منبع"
+                    },
+                    {
+                        "name": "source_volume_id",
+                        "type": "integer",
+                        "title": "جلد"
+                    },
+                    {
+                        "name": "volume_number",
+                        "type": "integer",
+                        "title": "شمارۀ جلد"
+                    },
+                    {
+                        "name": "item_key",
+                        "type": "string",
+                        "title": "کلید مدخل"
+                    },
+                    {
+                        "name": "position",
+                        "type": "integer",
+                        "title": "ترتیب"
+                    },
+                    {
+                        "name": "entry_number",
+                        "type": "integer",
+                        "title": "شمارۀ مدخل"
+                    },
+                    {
+                        "name": "parent_id",
+                        "type": "integer",
+                        "title": "مدخل بالادست"
+                    },
+                    {
+                        "name": "kind",
+                        "type": "string",
+                        "title": "گونه"
+                    },
+                    {
+                        "name": "page_start",
+                        "type": "integer",
+                        "title": "صفحۀ آغاز"
+                    },
+                    {
+                        "name": "page_end",
+                        "type": "integer",
+                        "title": "صفحۀ پایان"
+                    },
+                    {
+                        "name": "title",
+                        "type": "string",
+                        "title": "عنوان"
+                    },
+                    {
+                        "name": "author_text",
+                        "type": "string",
+                        "title": "پدیدآور چنان‌که در منبع آمده"
+                    },
+                    {
+                        "name": "author_death_year",
+                        "type": "integer",
+                        "title": "سال درگذشت پدیدآور"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "source_entries",
+            "path": "csv/source_entries.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "ارجاع‌ها به منابع",
+            "description": "جای هر نسخه، اثر یا شخص در منابع: منبع، جلد، صفحه و شمارۀ مدخل. ارجاع‌های ردشده و متن مدخل‌ها در این انتشار نیست.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "record_type",
+                        "type": "string",
+                        "title": "گونۀ رکورد (manuscript، work، person)"
+                    },
+                    {
+                        "name": "record_id",
+                        "type": "integer",
+                        "title": "شناسۀ رکورد"
+                    },
+                    {
+                        "name": "source_id",
+                        "type": "integer",
+                        "title": "منبع"
+                    },
+                    {
+                        "name": "source_volume_id",
+                        "type": "integer",
+                        "title": "جلد"
+                    },
+                    {
+                        "name": "volume_part_id",
+                        "type": "integer",
+                        "title": "بخش کتابخانه‌ای جلد"
+                    },
+                    {
+                        "name": "cataloger_id",
+                        "type": "integer",
+                        "title": "فهرست‌نگار"
+                    },
+                    {
+                        "name": "source_item_id",
+                        "type": "integer",
+                        "title": "مدخل چاپی"
+                    },
+                    {
+                        "name": "volume_number",
+                        "type": "integer",
+                        "title": "شمارۀ جلد"
+                    },
+                    {
+                        "name": "page_start",
+                        "type": "integer",
+                        "title": "صفحۀ آغاز"
+                    },
+                    {
+                        "name": "page_end",
+                        "type": "integer",
+                        "title": "صفحۀ پایان"
+                    },
+                    {
+                        "name": "entry_number",
+                        "type": "integer",
+                        "title": "شمارۀ مدخل"
+                    },
+                    {
+                        "name": "shelfmark_page",
+                        "type": "string",
+                        "title": "صفحۀ شمارۀ نسخه"
+                    },
+                    {
+                        "name": "role",
+                        "type": "string",
+                        "title": "نقش ارجاع"
+                    },
+                    {
+                        "name": "is_primary",
+                        "type": "boolean",
+                        "title": "رکورد از این مدخل ساخته شده"
+                    },
+                    {
+                        "name": "citation_text",
+                        "type": "string",
+                        "title": "عبارت ارجاع"
+                    },
+                    {
+                        "name": "locations",
+                        "type": "array",
+                        "title": "جاهای دیگر"
+                    },
+                    {
+                        "name": "url",
+                        "type": "string",
+                        "title": "نشانی رکورد در فهرست برخط"
+                    },
+                    {
+                        "name": "origin",
+                        "type": "string",
+                        "title": "مأخذ پیوند"
+                    },
+                    {
+                        "name": "match_method",
+                        "type": "string",
+                        "title": "روش تطبیق"
+                    },
+                    {
+                        "name": "confidence",
+                        "type": "integer",
+                        "title": "اطمینان تطبیق"
+                    },
+                    {
+                        "name": "status",
+                        "type": "string",
+                        "title": "وضع (verified بازبینی‌شده، unverified بازبینی‌نشده)"
+                    },
+                    {
+                        "name": "secondhand",
+                        "type": "boolean",
+                        "title": "مأخذ دست دوم"
+                    },
+                    {
+                        "name": "record_has_firsthand",
+                        "type": "boolean",
+                        "title": "رکورد مأخذ دست‌اولی با برگه یا متن دارد"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "manuscript_notes",
+            "path": "csv/manuscript_notes.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "یادداشت‌های نسخه‌ها",
+            "description": "یادداشت‌های فهرست دربارۀ هر نسخه (تملک، وقف، مهر، حاشیه…). ستون reader می‌گوید آن را انسان خوانده، مدل زبانی، یا از فهرست برخط آمده است.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "manuscript_id",
+                        "type": "integer",
+                        "title": "نسخه"
+                    },
+                    {
+                        "name": "position",
+                        "type": "integer",
+                        "title": "ترتیب"
+                    },
+                    {
+                        "name": "type",
+                        "type": "string",
+                        "title": "گونه"
+                    },
+                    {
+                        "name": "text",
+                        "type": "string",
+                        "title": "متن"
+                    },
+                    {
+                        "name": "also",
+                        "type": "array",
+                        "title": "گونه‌های دیگر"
+                    },
+                    {
+                        "name": "by_author",
+                        "type": "boolean",
+                        "title": "به دست مؤلف"
+                    },
+                    {
+                        "name": "by_author_hedge",
+                        "type": "string",
+                        "title": "تردید در دست مؤلف"
+                    },
+                    {
+                        "name": "hedge",
+                        "type": "string",
+                        "title": "واژۀ تردید"
+                    },
+                    {
+                        "name": "reader",
+                        "type": "string",
+                        "title": "خواننده (human انسان، model مدل زبانی، online_catalogue فهرست برخط)"
+                    },
+                    {
+                        "name": "typed_by",
+                        "type": "string",
+                        "title": "خوانندۀ دقیق"
+                    },
+                    {
+                        "name": "lang",
+                        "type": "string",
+                        "title": "زبان متن"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "text_excerpts",
+            "path": "csv/text_excerpts.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "آغاز و انجام",
+            "description": "آغاز و انجام نسخه‌ها و آثار، چنان‌که در فهرست آمده؛ چند آغاز یا انجام برای مجموعه‌ها.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "record_type",
+                        "type": "string",
+                        "title": "گونۀ رکورد"
+                    },
+                    {
+                        "name": "record_id",
+                        "type": "integer",
+                        "title": "شناسۀ رکورد"
+                    },
+                    {
+                        "name": "kind",
+                        "type": "string",
+                        "title": "گونه (incipit آغاز، explicit انجام)"
+                    },
+                    {
+                        "name": "n",
+                        "type": "integer",
+                        "title": "شماره"
+                    },
+                    {
+                        "name": "label",
+                        "type": "string",
+                        "title": "برچسب"
+                    },
+                    {
+                        "name": "is_part",
+                        "type": "boolean",
+                        "title": "بخشی از متن"
+                    },
+                    {
+                        "name": "text",
+                        "type": "string",
+                        "title": "متن"
+                    },
+                    {
+                        "name": "position",
+                        "type": "integer",
+                        "title": "ترتیب"
+                    },
+                    {
+                        "name": "same_as_excerpt_id",
+                        "type": "integer",
+                        "title": "همان بریدۀ دیگر"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "date_estimates",
+            "path": "csv/date_estimates.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "تخمین تاریخ‌ها",
+            "description": "تخمین: بازه‌ای که هوشواره از روی تاریخ‌های دیگر برای تاریخی ناگفته استنتاج کرده، با زنجیرۀ دلیل. داده‌ای خودکار است و بازبینی نشده.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "record_type",
+                        "type": "string",
+                        "title": "گونۀ رکورد"
+                    },
+                    {
+                        "name": "record_id",
+                        "type": "integer",
+                        "title": "شناسۀ رکورد"
+                    },
+                    {
+                        "name": "field",
+                        "type": "string",
+                        "title": "تاریخ"
+                    },
+                    {
+                        "name": "year_from",
+                        "type": "integer",
+                        "title": "زودترین سال (قمری)"
+                    },
+                    {
+                        "name": "year_to",
+                        "type": "integer",
+                        "title": "دیرترین سال (قمری)"
+                    },
+                    {
+                        "name": "from_rule",
+                        "type": "string",
+                        "title": "قاعدۀ زودترین"
+                    },
+                    {
+                        "name": "from_evidence_type",
+                        "type": "string",
+                        "title": "گونۀ دلیل زودترین"
+                    },
+                    {
+                        "name": "from_evidence_id",
+                        "type": "integer",
+                        "title": "شناسۀ دلیل زودترین"
+                    },
+                    {
+                        "name": "from_evidence_field",
+                        "type": "string",
+                        "title": "تاریخِ دلیل زودترین"
+                    },
+                    {
+                        "name": "from_depth",
+                        "type": "integer",
+                        "title": "گام‌های استنتاج زودترین"
+                    },
+                    {
+                        "name": "to_rule",
+                        "type": "string",
+                        "title": "قاعدۀ دیرترین"
+                    },
+                    {
+                        "name": "to_evidence_type",
+                        "type": "string",
+                        "title": "گونۀ دلیل دیرترین"
+                    },
+                    {
+                        "name": "to_evidence_id",
+                        "type": "integer",
+                        "title": "شناسۀ دلیل دیرترین"
+                    },
+                    {
+                        "name": "to_evidence_field",
+                        "type": "string",
+                        "title": "تاریخِ دلیل دیرترین"
+                    },
+                    {
+                        "name": "to_depth",
+                        "type": "integer",
+                        "title": "گام‌های استنتاج دیرترین"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "claims",
+            "path": "csv/claims.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "گزاره‌های پذیرفته از منابع",
+            "description": "مقدارهایی که از مدخل منبعی خوانده و پذیرفته شده‌اند (فقط پذیرفته‌ها).",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "record_type",
+                        "type": "string",
+                        "title": "گونۀ رکورد"
+                    },
+                    {
+                        "name": "record_id",
+                        "type": "integer",
+                        "title": "شناسۀ رکورد"
+                    },
+                    {
+                        "name": "field",
+                        "type": "string",
+                        "title": "فیلد"
+                    },
+                    {
+                        "name": "value_text",
+                        "type": "string",
+                        "title": "مقدار"
+                    },
+                    {
+                        "name": "value_json",
+                        "type": "object",
+                        "title": "مقدار ساختاری"
+                    },
+                    {
+                        "name": "source_entry_id",
+                        "type": "integer",
+                        "title": "ارجاع"
+                    },
+                    {
+                        "name": "method",
+                        "type": "string",
+                        "title": "روش خواندن"
+                    },
+                    {
+                        "name": "certainty",
+                        "type": "string",
+                        "title": "قطعیت"
+                    },
+                    {
+                        "name": "is_negative",
+                        "type": "boolean",
+                        "title": "گزارۀ منفی"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        },
+        {
+            "name": "work_text_relations",
+            "path": "csv/work_text_relations.csv",
+            "format": "csv",
+            "encoding": "utf-8-sig",
+            "title": "روابط متنی آثار",
+            "description": "آثاری که منبع در کنار اثری یاد کرده (شروح، حواشی، ترجمه‌ها…)، با پیوندشان به اثر یا شخص در فهارس؛ پیوندهای پیشنهادیِ بازبینی‌نشده نیستند.",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "integer",
+                        "title": "شناسه"
+                    },
+                    {
+                        "name": "work_id",
+                        "type": "integer",
+                        "title": "اثر"
+                    },
+                    {
+                        "name": "side",
+                        "type": "string",
+                        "title": "سو"
+                    },
+                    {
+                        "name": "type",
+                        "type": "string",
+                        "title": "گونۀ رابطه"
+                    },
+                    {
+                        "name": "text",
+                        "type": "string",
+                        "title": "عبارت منبع"
+                    },
+                    {
+                        "name": "note",
+                        "type": "string",
+                        "title": "یادداشت"
+                    },
+                    {
+                        "name": "source",
+                        "type": "string",
+                        "title": "منبع"
+                    },
+                    {
+                        "name": "position",
+                        "type": "integer",
+                        "title": "ترتیب"
+                    },
+                    {
+                        "name": "entry_key",
+                        "type": "string",
+                        "title": "کلید مدخل"
+                    },
+                    {
+                        "name": "linked_work_id",
+                        "type": "integer",
+                        "title": "اثر پیوندخورده"
+                    },
+                    {
+                        "name": "linked_person_id",
+                        "type": "integer",
+                        "title": "شخص پیوندخورده"
+                    },
+                    {
+                        "name": "link_source",
+                        "type": "string",
+                        "title": "مأخذ پیوند"
+                    },
+                    {
+                        "name": "link_status",
+                        "type": "string",
+                        "title": "وضع پیوند"
+                    },
+                    {
+                        "name": "confidence",
+                        "type": "number",
+                        "title": "اطمینان"
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        }
+    ]
+}
