@@ -2,7 +2,7 @@
   "upload_type": "dataset",
   "title": "Fahares: Database of the Manuscripts of the Islamic World, open data",
   "creators": [{"name": "Fahares (فهارس)"}],
-  "description": "<p>Open data of Fahares (https://fahares.net), a database of the manuscripts of the Islamic world: manuscripts, works, people, libraries, catalogues and the entries that link them, in 34 tables. Persian, Arabic and English documentation is in README.md.</p><p>This record archives the repository at the release tag: documentation, column descriptions (datapackage.json), a 20-row sample of every table, manifest.json and SHA256SUMS. The full data files (CSV, JSONL, XLSX and SQLite) are attached to the GitHub release of the same name: https://github.com/fahares/fahares-data/releases</p><p>Please cite Fahares, the release (or this DOI) and link to https://fahares.net.</p>",
+  "description": "<p>Open data of Fahares (https://fahares.net), a database of the manuscripts of the Islamic world: manuscripts, works, people, libraries, catalogues and the entries that link them, in 34 tables. Persian, Arabic and English documentation is in README.md.</p><p>This record archives the repository at the release tag: documentation, column descriptions (datapackage.json), a 20-row sample of every table, manifest.json and SHA256SUMS. The full data files (CSV, JSONL, XLSX, Parquet and SQLite) are attached to the GitHub release of the same name: https://github.com/fahares/fahares-data/releases</p><p>Please cite Fahares, the release (or this DOI) and link to https://fahares.net.</p>",
   "license": "cc-by-4.0",
   "access_right": "open",
   "language": "fas",
